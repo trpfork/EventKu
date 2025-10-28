@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Christmas Party 2023",
+    "organizer": "Gullie Global Community",
+    "imageUrl": "https://picsum.photos/seed/event1/600/400",
+    "fee": "$561.00",
+    "date": "Sunday, December 24",
+    "startTime": "07:00 PM",
+    "endTime": "10:00 PM",
+    "locationName": "94025, Menlo Park",
+    "locationAddress": "West Menlo Park, California",
+    "description": "Time flies! DeGods is turning two and we're getting together to celebrate friendship. Join us this Sunday for a De[LA] Sunday Funday with DeGods x y00ts. Web3",
+    "category": "Musik"
+  },
+  {
+    "id": 2,
+    "title": "Flutter Developer Workshop",
+    "organizer": "Komunitas Flutter Indo",
+    "imageUrl": "https://picsum.photos/seed/event2/600/400",
+    "fee": "Free",
+    "date": "Saturday, November 15",
+    "startTime": "09:00 AM",
+    "endTime": "03:00 PM",
+    "locationName": "Online Event",
+    "locationAddress": "via Zoom Webinar",
+    "description": "Mari kita bedah fitur-fitur terbaru di Flutter. Workshop ini cocok untuk pemula maupun yang sudah berpengalaman. Akan ada sesi Q&A langsung.",
+    "category": "Workshop"
+  },
+  {
+    "id": 3,
+    "title": "Maraton Pagi Ceria",
+    "organizer": "Health Runners ID",
+    "imageUrl": "https://picsum.photos/seed/event3/600/400",
+    "fee": "$25.00",
+    "date": "Sunday, November 23",
+    "startTime": "06:00 AM",
+    "endTime": "09:00 AM",
+    "locationName": "GBK Senayan",
+    "locationAddress": "Jl. Pintu Satu Senayan, Jakarta",
+    "description": "Ayo lari bersama untuk merayakan gaya hidup sehat! Dapatkan medali eksklusif dan jersey untuk semua finisher 10K.",
+    "category": "Olahraga"
+  },
+  {
+    "id": 4,
+    "title": "Pameran Seni Digital",
+    "organizer": "Creative Hub",
+    "imageUrl": "https://picsum.photos/seed/event4/600/400",
+    "fee": "$10.00",
+    "date": "Friday, December 5",
+    "startTime": "10:00 AM",
+    "endTime": "08:00 PM",
+    "locationName": "Galeri Nasional",
+    "locationAddress": "Jl. Medan Merdeka Tim., Jakarta",
+    "description": "Menampilkan karya-karya terbaik dari seniman digital lokal. Nikmati pengalaman seni imersif dengan teknologi VR terbaru.",
+    "category": "Pameran"
+  }
+]
